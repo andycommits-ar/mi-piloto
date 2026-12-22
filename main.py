@@ -1,5 +1,5 @@
-print("====================================")
+print("=" * 36)
 print("PYTHON COMMAND CENTER")
-print("====================================")
+print("=" * 36)
 print()
 print("Bienvenido a tu centro de comandos.")
